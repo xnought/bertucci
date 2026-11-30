@@ -1,0 +1,13 @@
+{
+	"name": "bertucci",
+	"private": true,
+	"type": "module",
+	"description": "Dev tooling only. The site is plain HTML/CSS with no build step.",
+	"scripts": {
+		"serve": "node scripts/verify.mjs --serve --port 8000",
+		"verify": "node scripts/verify.mjs"
+	},
+	"devDependencies": {
+		"playwright": "^1.49.1"
+	}
+}
